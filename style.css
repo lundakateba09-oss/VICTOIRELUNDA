@@ -1,0 +1,186 @@
+:root {
+    --bg-color: #1a1a40; /* Bleu marine profond du fond */
+    --card-bg: #4a4e8c; /* Violet/Bleu de la carte */
+    --text-white: #ffffff;
+    --btn-bg: #ffffff;
+    --btn-text: #4a4e8c;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--bg-color);
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-white);
+}
+
+.card {
+    background-color: var(--card-bg);
+    width: 350px;
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.profile-img img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.titles p {
+    margin: 5px 0;
+    font-weight: 300;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.social-icons {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.icon {
+    width: 35px;
+    height: 35px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.btn-contact {
+    display: inline-block;
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    padding: 12px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-contact:hover {
+    background-color: #f0f0f0;
+}
+.icon.whatsapp-group {
+    /* Style spécifique pour le groupe */
+    border: 2px dashed #25D366; /* Un contour pointillé pour symboliser le groupe */
+}
+
+.icon.whatsapp-group:hover {
+    background-color: #128C7E; /* Vert plus foncé pour le groupe */
+    transform: translateY(-5px); /* Animation de soulèvement */
+}
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap; /* Pour que les icônes passent à la ligne sur petit écran */
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    padding: 10px; /* Espace entre le bord du cercle et le logo */
+}
+
+.icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Effets au survol */
+.icon:hover {
+    transform: translateY(-5px);
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.icon.youtube:hover { background-color: #FF0000; }
+.icon.whatsapp:hover { background-color: #25D366; }
+.icon.linkedin:hover { background-color: #0077B5; }
+.icon.tiktok:hover { background-color: #000000; }
+/* Conteneur pour aligner les icônes */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Espace entre les icônes */
+    margin: 30px 0;
+    flex-wrap: wrap; /* S'adapte aux petits écrans */
+}
+
+/* Le style de base de l'icône (le cercle) */
+.icon {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(255, 255, 255, 0.1); /* Fond semi-transparent de base */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    padding: 10px; /* Espace entre le cercle et le logo */
+    text-decoration: none;
+    box-sizing: border-box;
+    position: relative; /* Pour l'effet de flou */
+    overflow: hidden; /* Pour que le flou ne dépasse pas */
+}
+
+/* Le logo SVG à l'intérieur */
+.icon svg {
+    width: 100%;
+    height: 100%;
+    opacity: 0.9; /* Un peu transparent pour correspondre à l'image */
+}
+
+/* L'effet de flou d'arrière-plan (glassmorphism) */
+.icon::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    border-radius: 50%;
+    background-color: inherit;
+    filter: blur(5px); /* L'effet de flou */
+    z-index: -1;
+}
+
+/* --- Effets au survol (Hover) --- */
+
+.icon:hover {
+    transform: translateY(-5px); /* Soulèvement */
+    background-color: rgba(255, 255, 255, 0.25); /* Fond plus clair */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2); /* Ombre portée */
+}
+
+.icon:hover svg {
+    opacity: 1; /* Le logo devient opaque */
+}
